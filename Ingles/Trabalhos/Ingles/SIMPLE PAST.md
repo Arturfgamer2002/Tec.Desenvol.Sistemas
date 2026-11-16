@@ -1,0 +1,29 @@
+Passem estes verbos para o SIMPLE PAST
+
+run → ran
+like → liked
+live → lived
+work → worked
+kiss → kissed
+walk → walked
+watch → watched
+write → wrote
+kick → kicked
+look → looked
+dress → dressed
+fight → fought
+code → coded
+listen → listened
+talk → talked
+open → opened
+close → closed
+clean → cleaned
+cook → cooked
+help → helped
+visit → visited
+study → studied
+cry → cried
+stop → stopped
+want → wanted
+need → needed
+go → went
